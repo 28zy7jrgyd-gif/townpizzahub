@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /admin-v8.html
+
+Sitemap: https://www.townpizzahub.com/sitemap.xml
